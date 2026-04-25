@@ -1,0 +1,11 @@
+{
+  "name": "sa-id-validator-api",
+  "version": "1.0.0",
+  "description": "South African ID Number Validator API — Vercel serverless function",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "south-africa-utils": "^1.0.0"
+  }
+}
