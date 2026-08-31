@@ -17,6 +17,17 @@ Returns:
 }
 ```
 
+## One-click deploy
+
+Deploy free to Vercel in one click (no account cost):
+
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/TlangelaniBrian/sa-id-validator-api)
+
+Then use:
+\`\`\`
+GET https://<your-project>.vercel.app/api/validate?id=9002285800088
+\`\`\`
+
 ## Deploy
 
 ```bash
